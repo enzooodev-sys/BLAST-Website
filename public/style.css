@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090909;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #222;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #b89548;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.login-btn, .main-btn {
+    background: #b89548;
+    color: black;
+    padding: 13px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 12%;
+}
+
+.subtitle {
+    color: #b89548;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 0.95;
+    font-weight: 900;
+}
+
+h1 span {
+    color: #b89548;
+}
+
+.description {
+    color: #999;
+    max-width: 470px;
+    line-height: 1.8;
+    margin: 30px 0;
+}
+
+.main-btn {
+    width: fit-content;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 50px 8%;
+}
+
+.feature-card {
+    background: #141414;
+    border: 1px solid #292929;
+    padding: 35px;
+    min-height: 160px;
+}
+
+.feature-card h2 {
+    color: #b89548;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    color: #999;
+    font-size: 14px;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    color: #666;
+    font-size: 11px;
+    border-top: 1px solid #222;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        padding: 0 5%;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
